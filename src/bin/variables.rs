@@ -1,10 +1,13 @@
+const MAX_POINTS: u32 = 100_000; // constant variables are immutable and must have a type
 fn main() {
-    let age = 21;
-    println!("My age is {}", age);
+    let x = 5; // immutable variables means it cannot be changed after set
+    println!("x is {}", x); // {} this is a placeholder
 
-    let mut score = 100;
-    println!("Initial score: {}", score);
+    // shadowing
+    let y = 5;
+    println!("y is {}", y);
 
-    score = 150;
-    println!("Updated score: {}", score);
+    let y = y+1;
+    let y = y+2;
+    println!("y is {}", y);
 }
