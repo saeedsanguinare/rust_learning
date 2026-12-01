@@ -1,5 +1,3 @@
-mod variables;
-
-fn main() {
-    variables::calculate();
+fn main(){
+    println!("Hello Rust");
 }
